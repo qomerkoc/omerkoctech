@@ -1,0 +1,135 @@
+[
+  {
+    "text": "Bunu",
+    "startMs": 100,
+    "endMs": 450,
+    "timestampMs": 275,
+    "confidence": 1
+  },
+  {
+    "text": " bilmiyorsan",
+    "startMs": 450,
+    "endMs": 1100,
+    "timestampMs": 775,
+    "confidence": 1
+  },
+  {
+    "text": " ChatGPT'yi",
+    "startMs": 1100,
+    "endMs": 1700,
+    "timestampMs": 1400,
+    "confidence": 1
+  },
+  {
+    "text": " yanlış",
+    "startMs": 1700,
+    "endMs": 2100,
+    "timestampMs": 1900,
+    "confidence": 1
+  },
+  {
+    "text": " kullanıyorsun.",
+    "startMs": 2100,
+    "endMs": 2900,
+    "timestampMs": 2500,
+    "confidence": 1
+  },
+  {
+    "text": " Bu",
+    "startMs": 2900,
+    "endMs": 3100,
+    "timestampMs": 3000,
+    "confidence": 1
+  },
+  {
+    "text": " gizli",
+    "startMs": 3100,
+    "endMs": 3500,
+    "timestampMs": 3300,
+    "confidence": 1
+  },
+  {
+    "text": " özellik",
+    "startMs": 3500,
+    "endMs": 4000,
+    "timestampMs": 3750,
+    "confidence": 1
+  },
+  {
+    "text": " her",
+    "startMs": 4000,
+    "endMs": 4250,
+    "timestampMs": 4125,
+    "confidence": 1
+  },
+  {
+    "text": " şeyi",
+    "startMs": 4250,
+    "endMs": 4600,
+    "timestampMs": 4425,
+    "confidence": 1
+  },
+  {
+    "text": " değiştiriyor.",
+    "startMs": 4600,
+    "endMs": 5600,
+    "timestampMs": 5100,
+    "confidence": 1
+  },
+  {
+    "text": " Önce",
+    "startMs": 5600,
+    "endMs": 5950,
+    "timestampMs": 5775,
+    "confidence": 1
+  },
+  {
+    "text": " ayarlara",
+    "startMs": 5950,
+    "endMs": 6500,
+    "timestampMs": 6225,
+    "confidence": 1
+  },
+  {
+    "text": " gir,",
+    "startMs": 6500,
+    "endMs": 6900,
+    "timestampMs": 6700,
+    "confidence": 1
+  },
+  {
+    "text": " kişiselleştir'e",
+    "startMs": 6900,
+    "endMs": 7600,
+    "timestampMs": 7250,
+    "confidence": 1
+  },
+  {
+    "text": " bas.",
+    "startMs": 7600,
+    "endMs": 8000,
+    "timestampMs": 7800,
+    "confidence": 1
+  },
+  {
+    "text": " 10",
+    "startMs": 8000,
+    "endMs": 8300,
+    "timestampMs": 8150,
+    "confidence": 1
+  },
+  {
+    "text": " saniyede",
+    "startMs": 8300,
+    "endMs": 8900,
+    "timestampMs": 8600,
+    "confidence": 1
+  },
+  {
+    "text": " hazır.",
+    "startMs": 8900,
+    "endMs": 9400,
+    "timestampMs": 9150,
+    "confidence": 1
+  }
+]
